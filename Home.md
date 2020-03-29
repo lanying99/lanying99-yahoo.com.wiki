@@ -1,3 +1,4 @@
+https://www.duluthnewstribune.com/lifestyle/home-and-garden/5010832-Minnesota-sewing-army-creating-face-masks-to-help-fight-coronavirus
 
 ### 1. Choosing Materials:
 Recommendations for fabric here, rated by breathability and protection: <br>
